@@ -1,9 +1,17 @@
 # Assignment 3
 
-*Team 1:*
+*Team A:*
 
-*Team 2:*
+Ragnhildur, Elísabet, Hafrún
 
-*Team 3:*
+---
 
-*Team 4:*
+*Team B:*
+
+---
+
+*Team C:*
+
+---
+
+*Team D:*
