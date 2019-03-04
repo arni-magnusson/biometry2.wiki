@@ -1,17 +1,17 @@
-# Assignment 3
+# Assignment 3: Advanced Regression
 
-*Team A:*
+**Team A**
 
 Ragnhildur, Elísabet, Hafrún
 
 ---
 
-*Team B:*
+**Team B**
 
 ---
 
-*Team C:*
+**Team C**
 
 ---
 
-*Team D:*
+**Team D**
