@@ -20,4 +20,4 @@ Ragnhildur, Elísabet, Hafrún
 
 ---
 
-Not yet assigned: Einar, Hulda, Jóhannes, Laura Aixalà, Vigdís Freyja
+Not yet assigned: Einar, Hulda, Jóhannes, Laura, Vigdís
