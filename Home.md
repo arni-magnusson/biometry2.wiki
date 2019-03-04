@@ -8,6 +8,8 @@ Ragnhildur, Elísabet, Hafrún
 
 **Team B**
 
+Ölvir, Sébastien, Clara
+
 ---
 
 **Team C**
