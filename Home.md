@@ -17,3 +17,7 @@ Ragnhildur, Elísabet, Hafrún
 ---
 
 **Team D**
+
+---
+
+Not yet assigned: Einar, Hulda, Jóhannes, Laura Aixalà, Vigdís Freyja
