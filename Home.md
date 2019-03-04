@@ -1,7 +1,9 @@
-### Team 1:
+# Assignment 3
 
-### Team 2:
+*Team 1:*
 
-### Team 3:
+*Team 2:*
 
-### Team 4:
+*Team 3:*
+
+*Team 4:*
