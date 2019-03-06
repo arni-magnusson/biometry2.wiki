@@ -14,10 +14,10 @@ Ragnhildur, Elísabet, Hafrún
 
 **Team C**
 
+Einar, Hulda, Vigdís
+
 ---
 
 **Team D**
 
----
-
-Not yet assigned: Einar, Hulda, Jóhannes, Laura, Vigdís
+Jóhannes, Laura
