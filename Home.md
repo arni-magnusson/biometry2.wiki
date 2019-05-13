@@ -2,7 +2,7 @@
 
 **Team A**
 
-Ragnhildur, Elísabet, Hafrún
+Ragnhildur, Elisabeth, Hafrún
 
 ---
 
